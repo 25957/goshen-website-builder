@@ -4,132 +4,147 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Goshen Website Builder | We Build Websites That Bring You Customers</title>
-<meta name="description" content="Goshen Website Builder - Professional websites for schools, small businesses and churches in Mtubatuba, Midrand & South Africa. Hybrid service.">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
 body{background:#fff;color:#111;line-height:1.6}
 a{text-decoration:none}
 .container{max-width:1100px;margin:auto;padding:0 20px}
-.nav{background:#fff;border-bottom:1px solid #eee;padding:16px 0;position:sticky;top:0;z-index:20}
-.nav-inner{display:flex;justify-content:space-between;align-items:center}
-.logo{font-weight:900;font-size:22px;letter-spacing:1px;color:#0A1633}
-.logo span{display:block;font-size:10px;letter-spacing:4px;color:#B8962A;font-weight:700}
-.nav-links a{color:#333;margin-left:18px;font-size:14px}
-.btn-gold{background:#FFC107;color:#111!important;padding:12px 22px;border-radius:30px;font-weight:800;display:inline-block}
-.btn-dark{background:#0A1633;color:#fff!important;padding:12px 22px;border-radius:30px;font-weight:800;display:inline-block}
-.btn-green{background:#25D366;color:#fff!important;padding:12px 22px;border-radius:30px;font-weight:800;display:inline-block}
-.hero{background:#0A1633;color:#fff;padding:50px 0}
-.hero-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:30px;align-items:center}
-.hero h1{font-size:42px;line-height:1.15;margin-bottom:16px}
-.hero h1 span{color:#FFC107}
-.hero p{opacity:.9;margin-bottom:22px;max-width:520px}
-.hero-buttons a{margin-right:10px;margin-bottom:10px}
-.hero-small{font-size:13px;margin-top:16px;opacity:.8}
-.hero-visual{background:#fff;border-radius:16px;padding:14px;color:#111;box-shadow:0 10px 30px rgba(0,0,0,.3)}
-.hero-visual-top{background:#0A1633;color:#fff;border-radius:10px;padding:18px;text-align:center}
-.hero-visual-top b{font-size:20px}
-.hero-visual-top span{color:#FFC107}
-.hero-visual-box{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
-.mini{border:1px solid #eee;border-radius:10px;padding:12px;text-align:center;font-size:13px}
-.mini b{display:block;margin-bottom:4px}
-.section{padding:50px 0}
-.section h2{font-size:30px;text-align:center;margin-bottom:8px}
-.section p.sub{text-align:center;color:#666;margin-bottom:30px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.card{border:1px solid #eee;border-radius:16px;padding:24px}
-.card h3{margin-bottom:8px}
-.card p{color:#555;font-size:14px}
+/* TOP - LIKE PICTURE */
+.top{background:#fff;padding:12px 0;border-bottom:1px solid #eee;position:sticky;top:0;z-index:20}
+.top-inner{display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;align-items:center;gap:8px}
+.logo-icon{width:32px;height:32px;background:#FFC107;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;color:#0A1633}
+.logo-text{font-weight:900;font-size:18px;line-height:1;color:#0A1633}
+.logo-text small{display:block;font-size:11px;letter-spacing:1px;color:#555;font-weight:700}
+.nav a{color:#333;margin-left:14px;font-size:13px}
+.btn-gold{background:#FFC107;color:#111!important;padding:10px 18px;border-radius:20px;font-weight:800;font-size:13px;display:inline-block}
+.btn-dark{background:#0A1633;color:#fff!important;padding:11px 20px;border-radius:20px;font-weight:800;font-size:13px;display:inline-block}
+.btn-green{background:#25D366;color:#fff!important;padding:11px 20px;border-radius:20px;font-weight:800;font-size:13px;display:inline-block}
+/* HERO */
+.hero{padding:36px 0 30px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 0.95fr;gap:24px;align-items:center}
+.badge{display:inline-block;background:#FFF3CD;border:1px solid #FFC107;padding:5px 10px;border-radius:20px;font-size:11px;font-weight:700;margin-bottom:12px}
+.hero h1{font-size:38px;line-height:1.15;color:#0A1633;margin-bottom:12px}
+.hero h1 span{color:#0A1633}
+.hero p{color:#555;font-size:14px;margin-bottom:18px}
+.hero-btns a{margin-right:8px}
+.hero-checks{margin-top:14px;font-size:12px;color:#555}
+.hero-checks span{margin-right:12px}
+/* LAPTOP + PHONE - LIKE PICTURE */
+.devices{position:relative;height:260px}
+.laptop{position:absolute;left:0;top:10px;width:88%;height:200px;background:#0A1633;border:6px solid #111;border-radius:12px;padding:12px;color:#fff;overflow:hidden}
+.laptop b{font-size:14px}.laptop b span{color:#FFC107}
+.laptop p{font-size:11px;opacity:.8;margin:6px 0}
+.laptop-boxes{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:8px}
+.laptop-boxes div{background:#fff;color:#111;border-radius:6px;padding:8px;font-size:10px;text-align:center;font-weight:700}
+.phone{position:absolute;right:0;top:30px;width:32%;height:210px;background:#fff;border:5px solid #111;border-radius:18px;padding:10px;box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:2}
+.phone-top{background:#0A1633;color:#fff;border-radius:8px;padding:8px;text-align:center;font-size:10px;font-weight:800}
+.phone p{font-size:10px;color:#555;margin-top:8px;text-align:center}
+/* SECTIONS */
+.section{padding:36px 0}
+.section h2{text-align:center;font-size:26px;color:#0A1633}
+.section p.sub{text-align:center;color:#666;font-size:13px;margin:6px 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{border:1px solid #eee;border-radius:14px;padding:20px;text-align:center}
+.card .icon{font-size:22px;margin-bottom:8px}
+.card h3{font-size:15px;margin-bottom:6px}
+.card p{font-size:12px;color:#666}
+/* PRICING */
 .pricing-bg{background:#F8F9FF}
-.price-card{background:#0A1633;color:#fff;border:2px solid #FFC107;border-radius:16px;padding:28px;text-align:center;max-width:520px;margin:auto}
-.price-card .amt{font-size:36px;font-weight:900;margin:10px 0}
-.price-card ul{list-style:none;margin:16px 0;text-align:left;font-size:15px}
-.price-card li{padding:7px 0;border-bottom:1px solid #333}
-.work-card{background:#fff;border-radius:16px;overflow:hidden;border:1px solid #eee}
-.work-img{height:150px;background:linear-gradient(135deg,#0A1633,#2A4BD7);color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:20px;padding:10px}
-.work-card p{padding:16px;font-size:14px}
-.contact{background:#0A1633;color:#fff;text-align:center;padding:50px 20px}
-.contact h2{font-size:32px;margin-bottom:10px}
-footer{background:#071026;color:#fff;padding:24px 0}
-.footer-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
-.footer-logo{font-weight:900;font-size:22px;line-height:1}
+.price-main{background:#0A1633;color:#fff;border:2px solid #FFC107;border-radius:16px;padding:26px;text-align:center;max-width:540px;margin:0 auto}
+.price-main .amt{font-size:34px;font-weight:900;margin:8px 0}
+.price-main ul{list-style:none;margin:14px 0;text-align:left;font-size:14px}
+.price-main li{padding:6px 0;border-bottom:1px solid #2a3a5f}
+/* WORK */
+.work-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:14px}
+.work-left{background:#0A1633;color:#fff;border-radius:14px;padding:20px;text-align:center}
+.work-left .price-tag{background:#fff;color:#111;display:inline-block;padding:10px 16px;border-radius:10px;font-weight:900;margin:12px 0}
+.work-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.work-card{border:1px solid #eee;border-radius:12px;overflow:hidden}
+.work-img{height:110px;background:linear-gradient(135deg,#0A1633,#2A4BD7);color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:13px;padding:8px}
+.work-card p{padding:10px;font-size:12px}
+/* BOTTOM CTA */
+.cta{background:#0A1633;color:#fff;padding:30px 0}
+.cta-inner{display:grid;grid-template-columns:1.2fr 0.8fr;gap:20px;align-items:center}
+.cta h2{font-size:24px;margin-bottom:8px}
+/* FOOTER - LOGO BOTTOM LEFT */
+footer{background:#071026;color:#fff;padding:18px 0}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.footer-logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:16px}
 .footer-logo span{color:#FFC107}
-.footer-logo small{display:block;font-size:10px;letter-spacing:3px;color:#aaa;font-weight:700;margin-top:4px}
-.footer-right{font-size:13px;color:#aaa;text-align:right}
-@media(max-width:700px){.hero-grid{grid-template-columns:1fr}.hero h1{font-size:30px}.nav-links{display:none}.footer-inner{flex-direction:column;text-align:center}.footer-right{text-align:center}}
+.footer-right{font-size:11px;color:#aaa;text-align:right}
+@media(max-width:700px){.hero-grid,.cta-inner,.work-grid{grid-template-columns:1fr}.hero h1{font-size:28px}.nav{display:none}.devices{height:240px}.footer-inner{flex-direction:column;text-align:center}.footer-right{text-align:center}}
 </style>
 </head>
 <body>
 
-<div class="nav"><div class="container nav-inner">
-<div class="logo">GOSHEN<span>WEBSITE BUILDER</span></div>
-<div class="nav-links"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#work">Work</a><a href="https://wa.me/27649568297" class="btn-gold">WhatsApp</a></div>
+<!-- TOP NAV - LOGO LEFT BOLD -->
+<div class="top"><div class="container top-inner">
+<div class="logo"><div class="logo-icon">G</div><div class="logo-text">Goshen<small>Website Builder</small></div></div>
+<div class="nav"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#work">Portfolio</a><a href="#contact">Contact</a><a href="https://wa.me/27649568297" class="btn-gold">Get Your Website</a></div>
 </div></div>
 
+<!-- HERO - LIKE PICTURE -->
 <div class="hero"><div class="container hero-grid">
 <div>
-<h1>We Build Websites That <span>Bring You Customers</span></h1>
-<p>Professional websites for schools, small businesses, and churches. We create websites that are fast, easy to use, and designed to help you grow. Serving Mtubatuba & Midrand - Working Hybrid across South Africa.</p>
-<div class="hero-buttons">
-<a class="btn-gold" href="https://wa.me/27649568297?text=Hi%20Goshen,%20I%20want%20a%20website">Get Your Website</a>
-<a class="btn-green" href="https://wa.me/27649568297">WhatsApp Us</a>
+<div class="badge">Proudly South African &nbsp;|&nbsp; Based in KZN</div>
+<h1>We Build Websites That Bring You Customers</h1>
+<p>We design fast, professional websites for schools, small businesses and churches across Durban & KwaMbonambi, KZN. Grow your presence, attract more customers, and get found on Google.</p>
+<div class="hero-btns"><a class="btn-gold" href="https://wa.me/27649568297?text=Hi%20Goshen,%20I%20want%20a%20website">Get Your Website →</a><a class="btn-dark" href="https://wa.me/27649568297">Message us on WhatsApp</a></div>
+<p class="hero-checks"><span>✓ Local & Trusted</span><span>✓ Fast 7-Day Launch</span><span>✓ Support in English & isiZulu</span></p>
 </div>
-<p class="hero-small">Trusted by schools and businesses in KZN & Gauteng | Delivered in 7 Days</p>
-</div>
-<div class="hero-visual">
-<div class="hero-visual-top"><b>GOSHEN <span>Website Builder</span></b><br><small>Your Business Online in 7 Days</small></div>
-<div class="hero-visual-box">
-<div class="mini"><b>Website Design</b>Fast & Mobile Friendly</div>
-<div class="mini"><b>Google Profile</b>Found on Google Maps</div>
-<div class="mini"><b>Logo & Branding</b>Look Professional</div>
-<div class="mini"><b>WhatsApp Setup</b>Customers Reach You</div>
-</div>
+<div class="devices">
+<div class="laptop"><b>GOSHEN <span>Website Builder</span></b><p>Your school / business online in 7 days</p><div class="laptop-boxes"><div>Website Design</div><div>Google Profile</div><div>Logo & Branding</div></div><p style="margin-top:10px;background:#FFC107;color:#111;padding:6px;border-radius:6px;text-align:center;font-weight:800">Get Your Website</p></div>
+<div class="phone"><div class="phone-top">Goshen Website</div><p>Fast<br>Mobile Friendly<br>WhatsApp Button<br><br><b style="color:#0A1633">From R3,500</b></p></div>
 </div>
 </div></div>
 
-<div class="section" id="services"><div class="container">
-<h2>What We Do</h2><p class="sub">Everything you need to look professional online</p>
+<!-- SERVICES -->
+<div class="section" id="services" style="padding-top:10px"><div class="container">
+<h2>Simple Pricing Packages</h2><p class="sub">Affordable packages designed for schools, small businesses and churches. Pricing varies - Starting from R3,500 - To be re-evaluated.</p>
 <div class="grid">
-<div class="card"><h3>Website Design</h3><p>Beautiful, mobile-friendly websites that load fast and make people trust you.</p></div>
-<div class="card"><h3>Google Business Profile</h3><p>We put you on Google Maps so customers in Mtubatuba, Midrand & nearby can find you.</p></div>
-<div class="card"><h3>Logo & Branding</h3><p>Logo, colours & flyers that make your business look big and professional.</p></div>
-<div class="card"><h3>Social Media Setup</h3><p>Facebook & WhatsApp Business setup so customers can reach you easily.</p></div>
+<div class="card"><div class="icon">🌐</div><h3>Website Design</h3><p>Modern, responsive website built for speed, mobile-first, and designed to convert visitors into customers.</p></div>
+<div class="card"><div class="icon">📍</div><h3>Google Business Profile</h3><p>Set up and optimise your Google profile to appear in local search and Google Maps. More visibility, more clients.</p></div>
+<div class="card"><div class="icon">🎨</div><h3>Logo & Branding</h3><p>Professional logo, brand colours, and visual identity that make your business look trusted and consistent.</p></div>
+<div class="card"><div class="icon">📱</div><h3>Social Media Setup</h3><p>Facebook & WhatsApp Business setup, design, and content templates to grow your social presence.</p></div>
 </div>
 </div></div>
 
-<div class="section pricing-bg" id="pricing"><div class="container">
-<h2>Simple Pricing</h2><p class="sub">Pricing varies depending on your needs. Starting from R3,500 - To be re-evaluated after consultation.</p>
-<div style="background:#FFF3CD;border:1px solid #FFC107;border-radius:12px;padding:14px;text-align:center;margin-bottom:24px;font-weight:700">Please Note: Pricing Varies - Starting at R3,500. Final price to be re-evaluated based on your business needs, number of pages & features.</div>
-
-<div class="price-card"><h3>Business Package</h3><div class="amt">From R3,500</div><p>For Growing Businesses</p><ul><li>Up to 5 Pages</li><li>Google Business Profile</li><li>Logo Design</li><li>Contact Form & WhatsApp Button</li><li>7 Days Delivery</li></ul><a class="btn-gold" href="https://wa.me/27649568297?text=Hi%20Goshen,%20I%20want%20the%20Business%20package">Choose Business</a></div>
-
-<div style="text-align:center;margin-top:28px">
-<p style="margin-bottom:14px;font-weight:700;font-size:17px">Need something different? Schools, multi-page sites, online shops?</p>
-<a class="btn-gold" href="https://wa.me/27649568297?text=Hi%20Goshen,%20Please%20send%20me%20your%20full%20pricelist">Send Enquiry for Full Pricelist</a>
-<p style="margin-top:10px;font-size:14px;color:#666">For more pricelist info, send an enquiry on WhatsApp or Email.</p>
-<a href="mailto:thabisovele@gmail.com?subject=Request for Full Pricelist - Goshen Website Builder" style="color:#0A1633;font-weight:700;text-decoration:underline">Or Email Us for Pricelist: thabisovele@gmail.com</a>
+<!-- PRICING - ONLY BUSINESS -->
+<div class="section pricing-bg" id="pricing" style="padding-top:10px"><div class="container">
+<div style="background:#FFF3CD;border:1px solid #FFC107;border-radius:12px;padding:12px;text-align:center;margin-bottom:20px;font-weight:700;font-size:13px">Please Note: Pricing Varies - Starting at R3,500. Final price to be re-evaluated based on your business needs, pages & features.</div>
+<div class="price-main"><h3>Business Package - Most Popular</h3><div class="amt">From R3,500</div><p>For Growing Businesses</p><ul><li>✓ Up to 5 Pages</li><li>✓ Google Business Profile</li><li>✓ Logo Design</li><li>✓ Contact Form & WhatsApp Button</li><li>✓ 7 Days Delivery</li></ul><a class="btn-gold" href="https://wa.me/27649568297?text=Hi%20Goshen,%20I%20want%20the%20Business%20package">Choose Business</a></div>
+<div style="text-align:center;margin-top:22px">
+<p style="font-weight:700;margin-bottom:10px">For more pricelist info, send an enquiry</p>
+<a class="btn-gold" href="https://wa.me/27649568297?text=Hi%20Goshen,%20Please%20send%20me%20your%20full%20pricelist">Send Enquiry for Full Pricelist</a><br><br>
+<a href="mailto:thabisovele@gmail.com?subject=Request for Full Pricelist" style="color:#0A1633;font-weight:700;text-decoration:underline;font-size:13px">Or Email Us: thabisovele@gmail.com</a>
 </div>
 </div></div>
 
+<!-- RECENT WORK -->
 <div class="section" id="work"><div class="container">
-<h2>Recent Work</h2><p class="sub">Real websites for real South African businesses</p>
-<div class="grid">
-<div class="work-card"><div class="work-img">Kwambonambi<br>Secondary</div><p><b>School Website</b><br>Admissions, gallery, news & contact. Built for parents to find the school easily.</p></div>
-<div class="work-card"><div class="work-img">Coastal Cafe<br>Durban</div><p><b>Restaurant Website</b><br>Menu, bookings & WhatsApp orders. Customers increased in 2 weeks.</p></div>
-<div class="work-card"><div class="work-img">KZN Builders Co.</div><p><b>Construction Website</b><br>Services, projects & quote form. Now gets quotes from Google.</p></div>
+<h2>Recent Work</h2><p class="sub">A selection of school and business websites we have designed</p>
+<div class="work-grid">
+<div class="work-left"><p>Need a bigger website?</p><div class="price-tag">Business<br>From R3,500<br><small>Price to be re-evaluated</small></div><p style="font-size:12px">Full website + branding package</p></div>
+<div class="work-cards">
+<div class="work-card"><div class="work-img">Umfolozi Primary School</div><p><b>School Website</b><br>Admissions, gallery & news</p></div>
+<div class="work-card"><div class="work-img">Coastal Cafe Durban</div><p><b>Restaurant Website</b><br>Menu & WhatsApp orders</p></div>
+<div class="work-card"><div class="work-img">KZN Builders Co.</div><p><b>Construction Website</b><br>Services & quote form</p></div>
+<div class="work-card"><div class="work-img">Your Business Here</div><p><b>Next Project?</b><br>Your business could be next</p></div>
+</div>
 </div>
 </div></div>
 
-<div class="contact">
-<h2>Ready to Start? Let's Build Your Website Today.</h2>
-<p style="margin-bottom:22px;opacity:.9">Tell us what business you have, we'll reply in less than 1 hour.</p>
-<a class="btn-green" href="https://wa.me/27649568297">WhatsApp: 064 956 8297</a>
-<a class="btn-gold" href="mailto:thabisovele@gmail.com" style="margin-left:8px">Email Us</a>
-<p style="margin-top:20px;font-size:14px">Call: 064 956 8297 | Email: thabisovele@gmail.com<br>KZN, Mtubatuba / Gauteng, Midrand - Working Hybrid</p>
-</div>
+<!-- BOTTOM CTA -->
+<div class="cta" id="contact"><div class="container cta-inner">
+<div><h2>Ready to start? Let's build your website today.</h2><p style="font-size:13px;opacity:.9">Get in touch for a free consultation. We respond within 24 hours on WhatsApp.</p><p style="font-size:12px;margin-top:10px">Call: 064 956 8297 | Email: thabisovele@gmail.com<br>KZN, Mtubatuba / Gauteng, Midrand - Working Hybrid</p></div>
+<div style="text-align:right"><a class="btn-gold" href="https://wa.me/27649568297">Chat on WhatsApp - 064 956 8297</a></div>
+</div></div>
 
+<!-- FOOTER - LOGO BOTTOM LEFT -->
 <footer><div class="container footer-inner">
-<div class="footer-logo">GOSHEN <span>Website Builder</span><small>MTUBATUBA | MIDRAND</small></div>
-<div class="footer-right">© 2026 Goshen Website Builder<br>Mtubatuba, KZN & Midrand, Gauteng - Working Hybrid<br>WhatsApp: 064 956 8297 | thabisovele@gmail.com</div>
+<div class="footer-logo"><div class="logo-icon" style="width:26px;height:26px;font-size:14px">G</div> GOSHEN <span>Website Builder</span></div>
+<div class="footer-right">© 2026 Goshen Website Builder | Mtubatuba, KZN & Midrand, Gauteng - Working Hybrid<br>Privacy Policy | Terms</div>
 </div></footer>
 
 </body>
